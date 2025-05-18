@@ -1,1 +1,1 @@
-Welcome to the minigame wiki!
+welcome to the wiki
